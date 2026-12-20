@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pitch_black">#FF0A0F0D</color>
+    <color name="pitch_surface">#FF121A16</color>
+    <color name="pitch_emerald">#FF22C55E</color>
+    <color name="pitch_text">#FFE8F1EC</color>
+</resources>

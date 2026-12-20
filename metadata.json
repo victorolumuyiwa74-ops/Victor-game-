@@ -1,0 +1,6 @@
+{
+  "name": "Football Universe",
+  "description": "Offline football career simulation game built around Chelsea FC with a local AI simulation engine, full competitions, player statistics, awards, and multi-season history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
